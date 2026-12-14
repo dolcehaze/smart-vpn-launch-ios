@@ -1,5 +1,7 @@
 # Smart VPN Launch for iOS
 
+**Русский** | [English](README.en.md)
+
 Автоматический запуск ChatGPT, YouTube, Instagram и Telegram после подключения VPN Happ Plus и проверки двух сетевых маршрутов. Анимированный экран запуска показывает этап проверки, время и полученные IP. Не требует VPS, MCP, API-ключей или отдельного сервера.
 
 > Неофициальный проект. Не связан с Happ, Apple, OpenAI, Google, Meta или Telegram. Проверка маршрута не является проверкой безопасности VPN, а доступность IP API не гарантирует доступность целевого приложения.
@@ -112,7 +114,3 @@ node --test tests/*.test.cjs
 ## Лицензия
 
 Код и текстовая документация: MIT. Сторонние бренды и изображения исключены из лицензии; см. [LICENSE](LICENSE).
-
----
-
-English summary: iOS Shortcuts + Scriptable launcher for Happ Plus split tunneling. Connect VPN, compare IPv4 addresses of DIRECT and PROXY endpoints, display a progress view, and open the chosen app through a separate shortcut. No backend required. This is a route heuristic, not a VPN security or connectivity guarantee. Use the same exact shortcut names in the table above.
